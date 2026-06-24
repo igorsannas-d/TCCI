@@ -1,0 +1,216 @@
+% ---
+% Pacotes básicos
+% ---
+\usepackage{iftex}
+
+\ifxetex
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{polyglossia}
+\setdefaultlanguage[variant=brazilian]{portuguese}
+\setotherlanguages{english}
+\PolyglossiaSetup{portuguese}{indentfirst=true}
+\fi
+
+\ifluatex
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{polyglossia}
+\setdefaultlanguage[variant=brazilian]{portuguese}
+\setotherlanguages{english}
+\PolyglossiaSetup{portuguese}{indentfirst=true}
+%\setmonofont{Latin Modern Mono}
+%\defaultfontfeatures{Ligatures={Tex}}
+\fi
+
+\ifpdftex
+\usepackage{lmodern}			% Usa a fonte Latin Modern
+\usepackage[T1]{fontenc}		% Selecao de fontes.
+\usepackage[utf8]{inputenc}		% Codificacao do documento
+\fi
+
+\usepackage{lastpage}			% Ficha catalográfica
+\usepackage{indentfirst}		% Indenta o 1 parágrafo.
+\usepackage{color}				% Controle das cores
+\usepackage{graphicx}			% Inclusão de gráficos
+\usepackage{microtype} 			% melhorias de justificação
+\usepackage[]{pdfpages}         %permite colocar pdf no texto
+\usepackage{pdflscape}
+\usepackage{adjustbox}
+\usepackage{multirow}
+
+\newcommand{\quadroname}{Quadro}
+\newcommand{\listofquadrosname}{Lista de quadros}
+
+\newfloat{quadro}{loq}{\quadroname}
+\newlistof{listofquadros}{loq}{\listofquadrosname}
+\newlistentry{quadro}{loq}{0}
+
+% configurações para atender às regras da ABNT
+\setfloatadjustment{quadro}{\centering}
+\counterwithout{quadro}{chapter}
+\renewcommand{\cftquadroname}{\quadroname\space}
+\renewcommand*{\cftquadroaftersnum}{\hfill--\hfill}
+
+% Configuração de posicionamento padrão:
+\setfloatlocations{quadro}{hbtp}
+
+% Pacote para a definição de novas cores
+\usepackage{xcolor}
+% Definindo novas cores
+\definecolor{verde}{rgb}{0.25,0.5,0.35}
+\definecolor{jpurple}{rgb}{0.5,0,0.35}
+\definecolor{darkgreen}{rgb}{0.0, 0.2, 0.13}
+\usepackage{listings}
+\lstset{numberbychapter=false}
+
+% Altera o nome padrão do rótulo usado no comando \autoref{}
+\renewcommand{\lstlistingname}{Código}
+% Altera o rótulo a ser usando no elemento pré-textual "Lista de código"
+\renewcommand{\lstlistlistingname}{Lista de códigos}
+
+% Configura a ``Lista de Códigos'' conforme as regras da ABNT (para abnTeX2)
+\begingroup\makeatletter
+\let\newcounter\@gobble\let\setcounter\@gobbletwo
+\globaldefs\@ne \let\c@loldepth\@ne
+\newlistof{listings}{lol}{\lstlistlistingname}
+\newlistentry{lstlisting}{lol}{0}
+\endgroup
+
+\renewcommand{\cftlstlistingaftersnum}{\hfill--\hfill}
+
+\let\oldlstlistoflistings\lstlistoflistings
+\renewcommand{\lstlistoflistings}{%
+	\begingroup%
+	\let\oldnumberline\numberline%
+	\renewcommand{\numberline}{\lstlistingname\space\oldnumberline}%
+	\oldlstlistoflistings%
+	\endgroup}
+
+\newcommand{\estiloCodigo}{
+	\lstset{
+		language=Java,
+		basicstyle=\ttfamily\small,
+		keywordstyle=\color{blue}\bfseries,
+		stringstyle=\color{orange},
+		commentstyle=\color{black},
+		morecomment=[s][\color{blue}]{/**}{*/},
+		extendedchars=true,
+		showspaces=false,
+		showstringspaces=false,
+		numbers=none,
+		numberstyle=\tiny,
+		breaklines=true,
+		backgroundcolor=\color{cyan!3},
+		breakautoindent=true,
+		captionpos=b,
+		xleftmargin=0pt,
+		tabsize=1
+}}
+
+
+% ---
+% Pacotes adicionais
+% ---
+\usepackage{lipsum}				% para geração de dummy text
+
+
+
+% ---
+% Pacotes de citações
+% ---
+%\usepackage[brazilian,hyperpageref]{backref}	 % Paginas com as citações na bibl
+%\usepackage[alf]{abntex2cite}	% Citações padrão ABNT
+\usepackage[style=abnt,backref=true,backend=biber,citecounter=true]{biblatex}
+\addbibresource{referencias/referencias.bib}
+
+\DefineBibliographyStrings{brazil}{%
+	backrefpage = {Citado \arabic{citecounter} vez na página},
+	backrefpages = {Citado \arabic{citecounter} vezes nas páginas}
+}
+
+\setlength\bibitemsep{2.5\itemsep}
+
+\usepackage{csquotes}
+
+% ---
+% CONFIGURAÇÕES DE PACOTES
+% ---
+
+% ---
+% Configurações do pacote backref
+% Usado sem a opção hyperpageref de backref
+%\renewcommand{\backrefpagesname}{Citado na(s) página(s):~}
+% Texto padrão antes do número das páginas
+%\renewcommand{\backref}{}
+% Define os textos da citação
+%\renewcommand*{\backrefalt}[4]{
+%	\ifcase #1 %
+%	Nenhuma citação no texto.%
+%	\or
+%	Citado na página #2.%
+%	\else
+%	Citado #1 vezes nas páginas #2.%
+%	\fi}%
+% ---
+
+% ---
+% Configurações de aparência do PDF final
+
+% alterando o aspecto da cor azul
+\definecolor{blue}{RGB}{41,5,195}
+
+% informações do PDF
+\makeatletter
+\hypersetup{
+	%pagebackref=true,
+	pdftitle={\@title},
+	pdfauthor={\@author},
+	pdfsubject={\imprimirpreambulo},
+	pdfcreator={LaTeX with abnTeX2},
+	pdfkeywords={abnt}{latex}{abntex}{abntex2}{trabalho acadêmico},
+	colorlinks=true,       		% false: boxed links; true: colored links
+	linkcolor=black,          	% color of internal links
+	citecolor=black,        		% color of links to bibliography
+	filecolor=magenta,      		% color of file links
+	urlcolor=blue,
+	bookmarksdepth=4
+}
+\makeatother
+% ---
+
+% ---
+% Espaçamentos entre linhas e parágrafos
+% ---
+
+% O tamanho do parágrafo é dado por:
+\setlength{\parindent}{1.3cm}
+
+% Controle do espaçamento entre um parágrafo e outro:
+\setlength{\parskip}{0.2cm}  % tente também \onelineskip
+
+% ---
+% compila o indice
+% ---
+\makeindex
+% ---
+
+% Norma NBR10.520/2023 - Sobrenomes em minúsculas
+\renewcommand*{\UpperOrSC}[1]{#1}
+\renewcommand*{\UpperOrSCCite}[1]{#1}
+
+%fullcite com todos autores e não como cite
+\makeatletter
+\newcommand{\tempmaxup}[1]{\def\blx@maxcitenames{99}#1}
+\makeatother
+
+\DeclareCiteCommand{\fullcite}[\tempmaxup]
+{\usebibmacro{prenote}}
+{\usedriver
+	{}
+	{\thefield{entrytype}}}
+{\multicitedelim}
+{\usebibmacro{postnote}}
+
+\DeclareFieldFormat{url}{\bibstring{urlfrom}\addcolon\addspace\url{#1}}
+

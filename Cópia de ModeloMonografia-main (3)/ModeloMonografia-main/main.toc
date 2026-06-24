@@ -1,0 +1,64 @@
+\changetocdepth {4}
+\babel@toc {brazil}{}\relax 
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {1}\MakeTextUppercase []{Introdução}}{11}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Tema}{12}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Problema}{12}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Hipótese (opcional)}{13}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Objetivos}{13}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Objetivo geral}{13}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Objetivos específicos}{13}{subsection.1.4.2}%
+\contentsline {section}{\numberline {1.5}Justificativa}{14}{section.1.5}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {2}\MakeTextUppercase []{Referencial Bibliográfico}}{16}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Inclusão e Acessibilidade no ensino superior}{16}{section.2.1}%
+\contentsline {section}{\numberline {2.2}O NAPNE e o Atendimento às Pessoas com Necessidades Específicas nos Institutos Federais}{17}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Tecnologia Assistiva como Instrumento de Inclusão}{18}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Aplicativos Móveis e Sistemas de Gestão como Ferramentas de Acessibilidade}{20}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Engenharia de requisitos e modelagem conceitual de software}{21}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Design de Interação e Diretrizes de Acessibilidade \\Digital (WCAG/eMAG)}{22}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Trabalhos correlatos}{24}{section.2.7}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {3}\MakeTextUppercase []{Metodologia}}{27}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Tipo de pesquisa}{27}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Abordagem da Pesquisa}{27}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Objetivos da Pesquisa}{28}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Procedimentos Técnicos}{28}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Levantamento de Requisitos}{29}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Modelagem da Proposta de Solução}{29}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}Modelagem Conceitual}{29}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}Prototipagem da Interface}{29}{subsection.3.6.2}%
+\contentsline {subsection}{\numberline {3.6.3}Validação da Proposta}{29}{subsection.3.6.3}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {4}\MakeTextUppercase []{Resultados Esperados}}{31}{chapter.4}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {5}\MakeTextUppercase []{Cronograma}}{32}{chapter.5}%
+\vspace {\cftbeforechapterskip }
+\vspace {\cftbeforechapterskip }
+\renewcommand *{\cftappendixname }{AP\^ENDICE \space }
+\setlength {\cftpartindent }{\cftlastnumwidth } \setlength {\cftpartnumwidth }{2em}
+\cftinsert {A}
+\contentsline {part}{\uppercase {Ap\^endices}}{33}{section*.13}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\cftinsert {A}
+\contentsline {appendix}{\chapternumberline {A}\MakeTextUppercase []{Título do apêndice}}{34}{appendix.A}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\cftinsert {A}
+\contentsline {appendix}{\chapternumberline {B}\MakeTextUppercase []{Título do apêndice}}{35}{appendix.B}%
+\cftinsert {AAA}
+\renewcommand *{\cftappendixname }{ANEXO \space }
+\setlength {\cftpartindent }{\cftlastnumwidth } \setlength {\cftpartnumwidth }{2em}
+\cftinsert {A}
+\contentsline {part}{\uppercase {Anexos}}{36}{section*.14}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\cftinsert {A}
+\contentsline {appendix}{\chapternumberline {A}\MakeTextUppercase []{Título do anexo}}{37}{appendix.anexochapback.1}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\cftinsert {A}
+\contentsline {appendix}{\chapternumberline {B}\MakeTextUppercase []{Título do anexo}}{38}{appendix.anexochapback.2}%

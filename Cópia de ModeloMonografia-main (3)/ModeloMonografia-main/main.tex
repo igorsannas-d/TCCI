@@ -1,0 +1,270 @@
+%% Modelo de trabalho de conclusão de curso do baseaso em:
+%% abtex2-modelo-trabalho-academico.tex, v-1.9.6 laurocesar
+%% Copyright 2012-2016 by abnTeX2 group at http://www.abntex.net.br/
+%% This work consists of the files abntex2-modelo-trabalho-academico.tex,
+%% abntex2-modelo-include-comandos and abntex2-modelo-references.bib
+%%
+
+%% O abnTeX2, evolução do abnTeX (ABsurd Norms for TeX*), é uma suíte para LaTeX que atende os requisitos das normas da ABNT (Associação Brasileira de Normas Técnicas) para elaboração de documentos técnicos e científicos brasileiros, como artigos científicos, relatórios técnicos, trabalhos acadêmicos como teses, dissertações, projetos de pesquisa e outros documentos do gênero. A suíte abnTeX2 é composta por uma classe, por pacotes de citação e de formatação de estilos bibliográficos, por exemplos, modelos de documentos e por uma ampla documentação.
+%%
+
+\documentclass[
+	% -- opções da classe memoir --
+	12pt,				% tamanho da fonte
+	openright,			% capítulos começam em pág ímpar (insere página vazia caso preciso)
+	oneside,			% para impressão em recto e verso. Oposto a oneside
+	a4paper,			% tamanho do papel.
+	% -- opções da classe abntex2 --
+	%chapter=TITLE,		% títulos de capítulos convertidos em letras maiúsculas
+	%section=TITLE,		% títulos de seções convertidos em letras maiúsculas
+	%subsection=TITLE,	% títulos de subseções convertidos em letras maiúsculas
+	%subsubsection=TITLE,% títulos de subsubseções convertidos em letras maiúsculas
+	% -- opções do pacote babel --
+	english,			% idioma adicional para hifenização
+	%french,				% idioma adicional para hifenização
+	%spanish,			% idioma adicional para hifenização
+	brazil				% o último idioma é o principal do documento
+	]{abntex2}
+
+\input{configuracoes/pacotes_e_definicoes.tex}
+
+% ---
+% Informações de dados para CAPA e FOLHA DE ROSTO
+% ---
+\titulo{Proposta de Sistema Digital para Gerenciamento de Demandas de Acessibilidade no IFNMG – Campus Araçuaí}
+\autor{Igor Santana Chaves, Matuzalém Leite Batista}
+\local{Araçuaí -- MG}
+\data{2026}
+\orientador{Prof. Gustavo Rezende Sa }
+\coorientador{Prof. Luiz Filipe Carreiro Salazar}
+\instituicao{%
+  Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais -- IFNMG
+  \par
+  Tecnologia em Análise e Desenvolvimento de Sistemas
+  \par
+  Campus Araçuaí}
+\tipotrabalho{Monografia (Graduação)}
+
+% O preambulo deve conter o tipo do trabalho, o objetivo,
+% o nome da instituição e a área de concentração
+
+%PREAMBULO PARA AS MONOGRAFIAS (TCC II)
+%\preambulo{Monografia apresentada ao curso de Análise e Desenvolvimento de Sistemas do Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais, Campus Araçuaí, como parte dos requisitos para obtenção do título de Tecnólogo em Análise e Desenvolvimento de Sistemas.}
+
+%PREAMBULO PARA OS PROJETOS DE PESQUISA (TCC I)
+\preambulo{Projeto de pesquisa apresentado ao curso de Análise e Desenvolvimento de Sistemas do Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais, Campus Araçuaí, como parte dos requisitos para aprovação na disciplina de TCC I.}
+% ---
+
+% ----
+% Início do documento
+% ----
+\begin{document}
+
+% Seleciona o idioma do documento (conforme pacotes do babel)
+%\selectlanguage{english}
+
+% Retira espaço extra obsoleto entre as frases.
+\frenchspacing
+
+% ----------------------------------------------------------
+% ELEMENTOS PRÉ-TEXTUAIS
+% ----------------------------------------------------------
+
+% ---
+% Capa
+% ---
+\imprimircapa
+% ---
+
+% ---
+% Folha de rosto (* indica que haverá ficha bibliográfica)
+% ---
+\imprimirfolhaderosto*
+% ---
+
+% ---
+% Ficha Catalográfica
+% ---
+
+% Isto é um exemplo de Ficha Catalográfica, ou ``Dados internacionais de catalogação-na-publicação''. Você pode utilizar este modelo como referência. Porém, provavelmente a biblioteca da sua universidade lhe fornecerá um PDF com a ficha catalográfica definitiva após a defesa do trabalho. Quando estiver com o documento, salve-o como PDF no diretório do seu projeto e substitua todo o conteúdo de implementação deste arquivo pelo comando abaixo:
+
+% \begin{fichacatalografica}
+%     \includepdf{fig_ficha_catalografica.pdf}
+% \end{fichacatalografica}
+
+\include{1_pre_textuais/ficha_catalografica}
+
+% ---
+% Folha de aprovação
+% ---
+
+% Isto é um exemplo de Folha de aprovação, elemento obrigatório da NBR 14724/2011 (seção 4.2.1.3). Você pode utilizar este modelo até a aprovação do trabalho. Após isso, substitua todo o conteúdo deste arquivo por uma imagem da página assinada pela banca com o comando abaixo:
+% \includepdf{folhadeaprovacao_final.pdf}
+\include{1_pre_textuais/folha_aprovacao}
+
+% ---
+% Dedicatória
+% ---
+\include{1_pre_textuais/dedicatoria}
+
+% ---
+% Agradecimentos
+% ---
+%\include{1_pre_textuais/agradecimentos}
+
+% ---
+% Epígrafe
+% ---
+\include{1_pre_textuais/epigrafe}
+
+% ---
+% RESUMOS
+% ---
+\setlength{\absparsep}{18pt} % espaço dos parágrafos
+\include{1_pre_textuais/resumo}
+\include{1_pre_textuais/abstract}
+
+% ---
+% Lista de ilustrações
+% ---
+%\pdfbookmark[0]{\listfigurename}{lof}
+%\listoffigures*
+%\cleardoublepage
+% ---
+
+% ---
+% Lista de tabelas
+% ---
+%\pdfbookmark[0]{\listtablename}{lot}
+%\listoftables*
+%\cleardoublepage
+% ---
+
+% ---
+% Lista de quadros
+% ---
+%\pdfbookmark[0]{\listofquadrosname}{loq}
+%\listofquadros*
+%\cleardoublepage
+% ---
+
+% ---
+% Lista de códigos
+% ---
+\begin{comment}
+\pdfbookmark[0]{\lstlistlistingname}{lol}
+\begin{KeepFromToc}
+	\lstlistoflistings
+\end{KeepFromToc}
+\cleardoublepage
+\end{comment}
+% ---
+% Remove o capítulo da lista de códigos
+\counterwithout{lstlisting}{chapter}
+
+% ---
+% Lista de abreviaturas e siglas
+% ---
+\include{1_pre_textuais/siglas}
+
+% ---
+% Lista de símbolos
+% ---
+%\include{1_pre_textuais/simbolos}
+
+% ---
+% Sumario
+% ---
+\pdfbookmark[0]{\contentsname}{toc}
+\tableofcontents*
+\cleardoublepage
+% ---
+
+
+% ----------------------------------------------------------
+% ELEMENTOS TEXTUAIS
+% ----------------------------------------------------------
+\textual
+
+% ----------------------------------------------------------
+% PRÉ-PROJETO
+% Se o trabalho for o pré-projeto de TCC, retire os
+% comentários das linhas abaixo e comente as linhas do TCC
+% ----------------------------------------------------------
+
+\include{2_textuais/1_introducao}
+
+\include{2_textuais/2_referencial}
+
+\include{2_textuais/3_metodologia}
+
+\include{2_textuais/4_resultados_esperados}
+
+\include{2_textuais/5_cronograma}
+
+% ----------------------------------------------------------
+% TCC
+% Se o trabalho for o TCC pronto, retire os comentários
+% das linhas abaixo e comente as linhas do pré-projeto
+% ----------------------------------------------------------
+
+%\include{2_textuais/1_introducao}
+
+%\include{2_textuais/2_referencial}
+
+%\include{2_textuais/3_metodologia}
+
+%\include{2_textuais/4_resultados_alcancados}
+
+%\include{2_textuais/5_conclusao}
+
+% ---
+% Finaliza a parte no bookmark do PDF
+% para que se inicie o bookmark na raiz
+% e adiciona espaço de parte no Sumário
+% ---
+\phantompart
+
+% ----------------------------------------------------------
+% ELEMENTOS PÓS-TEXTUAIS
+% ----------------------------------------------------------
+\postextual
+
+% ---
+% Referências bibliográficas
+% ---
+\nocite{ibge1993,santos2014praticas,doxiadis1965,dewey1980,abntex2modelo-artigo,araujo2012,van86,guizzardi2005,macedo2005,masolo2010,guarino1995,bates2010}
+%\nocite{*}
+%\bibliography{referencias/referencias}
+\printbibliography
+
+% ---
+% Glossário
+% ---
+%\glossary
+
+% ---
+% Apêndices
+% ---
+\begin{apendicesenv}
+% Imprime uma página indicando o início dos apêndices
+\partapendices
+\include{3_pos_textuais/apendices}
+\end{apendicesenv}
+
+% ---
+% Anexos
+% ---
+\begin{anexosenv}
+% Imprime uma página indicando o início dos anexos
+\partanexos
+\include{3_pos_textuais/anexos}
+\end{anexosenv}
+
+%---
+% INDICE REMISSIVO
+%---
+\phantompart
+\printindex
+
+\end{document}
