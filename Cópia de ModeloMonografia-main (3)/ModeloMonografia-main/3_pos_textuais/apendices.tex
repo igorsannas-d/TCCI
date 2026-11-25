@@ -1,8 +1,97 @@
-\chapter{Título do apêndice}
+\chapter{Questionário aplicado aos membros do NAPNE}
+\label{ap:questionario}
 
-\lipsum[50]
+O instrumento foi aplicado em formulário eletrônico, intitulado ``Questionário de Levantamento e Validação -- NAPNE (IFNMG -- Campus Araçuaí)''. As questões e as opções de resposta foram as seguintes. 
 
-% ---
-\chapter{Título do apêndice}
+\begin{enumerate}
+	\item Qual é o seu cargo ou função no IFNMG -- Campus Araçuaí? (Assistente de Alunos; Pedagogo(a); Psicólogo(a); Técnico em Assuntos Educacionais; Docente Colaborador; outro.)
+	\item Como as demandas de acessibilidade e suporte pedagógico chegam hoje até o NAPNE? (múltipla escolha: o aluno comparece presencialmente ao setor; via e-mail institucional; por meio de encaminhamento de professores ou coordenação de curso; mensagens de WhatsApp; outro.)
+	\item Em sua percepção, quais são as maiores dificuldades no modelo atual de atendimento? (até 3 opções: ruídos ou falta de clareza na comunicação inicial com o estudante; dificuldade em centralizar e organizar o histórico de registros e documentos; barreiras físicas ou geográficas que impedem o aluno de ir resolver trâmites burocráticos; desconhecimento por parte de alunos elegíveis sobre a existência ou o papel do NAPNE; sobrecarga de processos manuais e administrativos.)
+	\item (Questão aberta) Descreva brevemente como é feito o acompanhamento histórico de um estudante hoje (por exemplo, planilha, pastas físicas, fichas impressas). Há riscos de perda de prazos ou informações?
+	\item Pensando em discentes que resistem ou desconhecem o núcleo, qual seria a melhor forma de aproximá-los por meio de uma área pública no aplicativo? Quais informações são cruciais na tela inicial, antes do \textit{login}? (escolha única: apresentação visual da equipe; mural digital com ações, projetos e fotos; guia simplificado explicando ``O que é o NAPNE'' e quem tem direito ao suporte; dicas de estudo e cartilhas sobre TDAH, TEA e acessibilidade; outro.)
+	\item No painel restrito, o aluno preencherá um formulário digital indicando suas especificidades. Qual formato é mais eficiente para o trabalho do NAPNE? (o discente preenche campos objetivos e anexa laudos; o discente agenda apenas o atendimento presencial inicial pelo aplicativo; modelo misto, em que o discente abre a solicitação burocrática online e o plano pedagógico é construído presencialmente.)
+	\item Sob a ótica de segurança e sigilo de dados (LGPD), quem deve ter acesso ao histórico detalhado e aos laudos do aluno no sistema? (apenas a equipe técnica direta do NAPNE; a equipe do NAPNE e a coordenação do curso do estudante; toda a comunidade acadêmica e os professores do estudante.)
+	\item Que tipo de mensagem ou frase de acolhimento, sutil e encorajadora, você sugeriria para as interfaces do aplicativo, para humanizar o contato? (questão aberta.)
+\end{enumerate}
 
-\lipsum[55-57]
+
+% Requer os pacotes: longtable, booktabs, array
+% Se o seu modelo ainda não usa \appendix, coloque \appendix antes desta seção.
+
+\chapter{Problemas encontrados na avaliação heurística}
+\label{ap:problemas}
+
+A Tabela~\ref{tab:problemas} apresenta os 42 problemas confirmados. Legenda das heurísticas de Nielsen: H1, visibilidade do status do sistema; H2, correspondência com o mundo real; H3, controle e liberdade do usuário; H4, consistência e padrões; H5, prevenção de erros; H6, reconhecimento em vez de memorização; H7, flexibilidade e eficiência de uso; H8, design estético e minimalista; H9, ajuda para reconhecer, diagnosticar e corrigir erros; H10, ajuda e documentação. A coluna ``Grav.'' indica a severidade de 0 a 4. As telas são numeradas de 1 a 15, na ordem do protótipo.
+
+{\footnotesize
+	\setlength{\tabcolsep}{4pt}
+	\begin{longtable}{@{}p{0.05\textwidth}p{0.08\textwidth}p{0.27\textwidth}p{0.15\textwidth}p{0.05\textwidth}p{0.27\textwidth}@{}}
+		\caption{Problemas encontrados, com heurística, severidade e recomendação}
+		\label{tab:problemas} \\
+		\toprule
+		\textbf{N.º} & \textbf{Tela} & \textbf{Problema} & \textbf{Heurística ou critério} & \textbf{Grav.} & \textbf{Recomendação} \\
+		\midrule
+		\endfirsthead
+		\toprule
+		\textbf{N.º} & \textbf{Tela} & \textbf{Problema} & \textbf{Heurística ou critério} & \textbf{Grav.} & \textbf{Recomendação} \\
+		\midrule
+		\endhead
+		\midrule
+		\multicolumn{6}{r}{\textit{Continua na próxima página}} \\
+		\endfoot
+		\bottomrule
+		\multicolumn{6}{l}{Fonte: elaborado pelo autor (2026).} \\
+		\endlastfoot
+		
+		% --- Página inicial e login ---
+		P01 & 1 & Página muito longa e cheia de texto, cansativa para público com TDAH e dislexia & H8; eMAG & 2 & Encurtar o texto, recolher a lista de públicos e subir o botão ``Entrar no sistema'' \\
+		P02 & 1 & Botões ``Acesso'', ``Permanência'' e ``Aprendizado'' parecem clicáveis, mas sem destino claro & H4; H2 & 2 & Tirar a aparência de botão ou rotular o destino \\
+		P03 & 1 & ``Conhecer o NAPNE'' com destino confuso, numa página que já explica o NAPNE & H2; H4 & 2 & Renomear indicando o destino ou remover \\
+		P04 & 1 & Bloco de imagem sem conteúdo e sem alternativa textual & WCAG 1.1.1; eMAG & 2 & Usar imagem real com texto alternativo ou marcá-la como decorativa \\
+		P05 & 1 & Mesmo ícone (coração, ``i'') com significados diferentes & H4; H6 & 1 & Ícone próprio para cada significado \\
+		P07 & 1 e 2 & Sem contato ou ajuda para quem não consegue entrar & H10 & 3 & Bloco ``Precisa de ajuda?'' com e-mail, telefone, sala e horário \\
+		P08 & 2 & ``Obrigatório'' aparece só no campo E-mail & H4; H5 & 1 & Marcar todos os campos obrigatórios do mesmo modo \\
+		P09 & 2 & Elementos repetidos e textos antes do formulário & H8 & 1 & Um só ``Voltar ao início'' e texto mais curto \\
+		P10 & 3 & Erros tratam só campo vazio; faltam e-mail inválido, conta inexistente e senha incorreta & H9; H5 & 2 & Criar mensagens que digam o que fazer em cada caso \\
+		P11 & 3 & Erro longe do campo e sem resumo geral & H9; WCAG 3.3.1 e 4.1.3 & 2 & Erro junto ao campo, resumo no topo e foco no primeiro erro \\
+		\midrule
+		% --- Estudante acompanha pedidos ---
+		P12 & 4, 9, 15 & Botão de áudio vira ícone sem texto, diferente das outras telas; ícone de perfil sem nome & H4; WCAG 1.1.1 e 2.5.3 & 3 & Escrever ``Ouvir tela'' em todas as telas, na mesma posição \\
+		P13 & 4, 9, 10, 15 & Navegação duplicada (``Voltar ao início'' e ``Início''; dois ``Voltar'') & H8; H4 & 1 & Manter um único caminho \\
+		P15 & 4, 9, 15 & Linguagem técnica (``triagem'', ``documentação sob conferência'', ``plano pedagógico individualizado'') & H2; eMAG & 3 & Reescrever em linguagem simples \\
+		P16 & 4, 9, 15 & \textit{Status} sem próximo passo, prazo ou responsável & H1 & 3 & Acrescentar ``O que acontece agora'' e prazo estimado \\
+		P17 & 4, 9, 15 & Aviso de atualização vago; mudança de situação sem destaque nem histórico & H1; WCAG 4.1.3 & 3 & Informar como será avisado, mostrar data e hora e histórico \\
+		P18 & 4, 9, 15 & ``Canais institucionais'' sem dizer quais & H10 & 3 & Listar canais reais e criar o botão ``Falar com o NAPNE'' \\
+		P19 & 8, 10 & Horário solicitado parece confirmado, mas é só preferência & H1; H2 & 2 & Rotular ``Horário solicitado (aguardando confirmação)'' \\
+		P20 & 10 & Após o envio, o estudante não pode editar, anexar, cancelar nem escrever à equipe & H3; H7 & 3 & Permitir essas ações enquanto a situação for ``Recebida'' \\
+		P21 & 9 & Pedido novo sem destaque e com estilo de descrição diferente & H4; H1 & 1 & Selo ``Novo'' temporário e padronização \\
+		\midrule
+		% --- Estudante cria um pedido ---
+		P23 & 5 a 7 & Só é possível escolher um tipo de apoio por pedido & H7; H3 & 2 & Caixas de seleção para vários tipos \\
+		P24 & 4, 7, 8, 9 & Datas e horas em formatos diferentes (11/29/2026 02:00 PM e 29/11/2026 14:00) & H4; H2 & 2 & Padronizar em dd/mm/aaaa e 24 horas \\
+		P25 & 7 & Campo de data aceita um domingo e não informa o funcionamento do NAPNE & H5 & 3 & Bloquear fins de semana, feriados e datas passadas; exibir horário de funcionamento \\
+		P26 & 6 & Erros espalhados, marcados de formas diferentes e sem resumo & H9; H4; WCAG 3.3.1 & 2 & Resumo no topo, marcação única e foco no primeiro erro \\
+		P27 & 5 a 7 & ``Obrigatório'' indicado de dois modos; asterisco sem legenda & H4; WCAG 3.3.2 & 2 & Padrão único, com legenda e marcação no código \\
+		P28 & 5 a 7 & Sair do formulário apaga o texto sem aviso (confirmado em teste) & H5; H3 & 3 & Confirmação antes de sair e rascunho automático \\
+		P29 & 5 a 7 & ``Arraste o arquivo'' é inadequado ao celular; sem opção de foto & H2; H7 & 1 & Remover o arrastar e incluir ``Tirar foto do documento'' \\
+		P30 & 5 a 7 & Consentimento genérico, sem informar quem acessa os dados nem política de privacidade; laudos têm dados de saúde & H10; H2; LGPD & 3 & Detalhar acesso, finalidade e prazo; incluir link da política \\
+		P31 & 5 a 7 & Título ``Construção coletiva e individual'' abstrato & H2 & 1 & Usar ``O que acontece depois do envio'' \\
+		P32 & 8 & Tela de sucesso sem o botão ``Ouvir tela'' & H4; eMAG & 2 & Incluir o botão e ler o protocolo \\
+		P33 & 8 & Protocolo não pode ser copiado nem aberto diretamente & H7; H6 & 2 & Botões ``Copiar protocolo'' e ``Ver detalhes'' \\
+		\midrule
+		% --- Equipe do NAPNE ---
+		P34 & 11 a 13 & Painel sobrecarregado; indicadores duplicados na aba ``Indicadores'' & H8; H4 & 2 & Deixar só contadores, busca e lista na tela principal \\
+		P35 & 11 a 13 & Nomes de situação inconsistentes (Em aberto, Novas, Triagem, Em análise) & H4; H2 & 3 & Um nome para cada situação, usado em todo o aplicativo \\
+		P36 & 11 a 13 & Filtros cortados na lateral, sem indicação de rolagem & H6; H7; WCAG 1.4.10 & 2 & Filtros em mais de uma linha ou indicador de rolagem \\
+		P37 & 11 a 13 & Botões repetidos (``Ver detalhes'', ``Atualizar status'') sem identificar o pedido & WCAG 2.4.4 e 2.5.3; eMAG & 3 & Nome acessível com o número do protocolo \\
+		P38 & 11 a 13 & Ícones sem nome e saída duplicada & H4; H2; WCAG 1.1.1 & 2 & Nomear os ícones e manter uma só forma de sair \\
+		P39 & 11 & Pedido parado desde 16/03/2025 sem alerta; sem ordenação & H1; H7 & 3 & Ordenação e destaque de pedidos parados \\
+		P40 & 11 a 14 & Equipe sem canal seguro para falar com o estudante & H7; H10 & 3 & Canal interno ligado ao protocolo \\
+		P41 & Todas & Função de mensagens ausente, embora seja objetivo do aplicativo; abas sem tela & H1; H7 & 4 & Criar mensagens nos dois lados e prototipar ou remover as abas \\
+		P42 & 12 & Poucas situações, sem observação e sem aviso de notificação; permite pular etapas & H5; H1; H7 & 3 & Novas situações, campo de observação e regra de etapas \\
+		P43 & 13 & Confirmação longe do cartão, sem desfazer nem histórico & H3; H1; WCAG 4.1.3 & 2 & Confirmação no cartão, ``Desfazer'' e registro das alterações \\
+		P44 & 14 & Detalhes da equipe idênticos aos do estudante e sem ações; horário parece confirmado & H7; H4; H1 & 3 & Incluir ações da equipe, rótulo ``Visão da equipe'' e ``Horário solicitado'' \\
+		P45 & 11 a 13 & Sem o botão ``Ouvir tela'' no painel (confirmado em teste) & H4; eMAG & 2 & Incluir o botão na mesma posição das demais telas \\
+	\end{longtable}
+}
+

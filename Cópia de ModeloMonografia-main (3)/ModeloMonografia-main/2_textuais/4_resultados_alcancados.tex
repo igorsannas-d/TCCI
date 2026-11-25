@@ -1,8 +1,379 @@
 \chapter{Resultados Alcançados}
 \label{resultados}
 
-Neste capítulo o(a) leitor(a) espera conhecer os resultados que você obteve durante seu trabalho. Porém, não é ``só'' isso. Os leitores também querem entender como seus resultados estão interligados com o conhecimento já construído e que foi apresentado por você no \autoref{referencial}. Portanto, \textbf{apresente} os resultados e \textbf{discuta-os}, fazendo paralelos com os resultados e as conclusões de outros autores que tratam do mesmo assunto que você está trabalhando.
+Este capítulo apresenta os resultados obtidos em cada etapa da metodologia (\autoref{metodologia}): a pesquisa documental, a análise dos trabalhos correlatos, a análise do questionário, o levantamento de requisitos, a modelagem conceitual, o protótipo e a avaliação heurística. Em seguida, os resultados são discutidos à luz do referencial teórico (\autoref{referencial}) e são apresentadas as limitações do estudo.
 
-\section{Mais um exemplo de seção}
+\section{Pesquisa documental}
+\label{sec:documental}
 
-Aqui você também pode usar esse recurso se quiser.
+A pesquisa documental examinou a legislação aplicável, as normativas institucionais e as diretrizes de acessibilidade digital citadas no \autoref{referencial}. A \autoref{qd:documental} sintetiza os dispositivos analisados em cada fonte e a sua aplicação nos requisitos do sistema proposto.
+
+\begin{table}[H]
+	\centering
+	\caption{Síntese da pesquisa documental}
+	\label{qd:documental}
+	\small
+	\begin{tabular}{p{4.0cm}p{6.0cm}p{4.2cm}}
+		\hline
+		\textbf{Fonte} & \textbf{O que exige ou sugere (Artigos/Seções)} & \textbf{Uso na proposta} \\
+		\hline
+		Lei nº 13.146/2015 (LBI) & Acessibilidade em meios digitais, barreiras comunicacionais e atendimento educacional inclusivo (Arts. 3º, 28 e 63). & Diretrizes gerais de acessibilidade e inclusão (Seção 2.1) \\
+		Decreto nº 7.611/2011 & Garantia do Atendimento Educacional Especializado (AEE) e eliminação de barreiras de comunicação e informação (Arts. 1º e 5º). & Fundamentação do atendimento educacional especializado (Seção 2.1) \\
+		Lei nº 13.709/2018 (LGPD) & Minimização de dados, consentimento destacado para dados sensíveis, transparência, segurança e auditoria (Arts. 5º, 6º, 11, 14 e 46). & RF09, RF13; RNF01 a RNF04, RNF12 \\
+		Resolução Consup nº 16/2019 (Regulamento do NAPNE) & Atribuições de acolhimento, triagem, acompanhamento, emissão de relatórios e sigilo das informações (Arts. 6º, 7º, 11 e 15). & Fundamentação das atribuições e sigilo do núcleo (Seção 2.2) \\
+		WCAG 2.1 (Nível AA) & Princípios perceptível, operável, compreensível e robusto; contraste mínimo, redimensionamento e compatibilidade com leitores de tela (Diretrizes 1.1, 1.3, 1.4, 2.4, 2.5, 3.2, 3.3 e 4.1). & RNF05, RNF08, RNF09 \\
+		eMAG (Versão 3.1) & Padronização da navegação, linguagem simples, explicação de siglas, ausência de limites de tempo e formulários acessíveis (Seções 1.9, 2.5--2.7, 3.4, 3.6, 3.8, 3.11--3.12, 4.1, 4.3 e 6.2). & RNF06 \\
+		\hline
+	\end{tabular}
+	\begin{flushleft}
+		\small Fonte: Autoria própria (2026).
+	\end{flushleft}
+\end{table}
+
+
+
+\section{Análise dos trabalhos correlatos}
+
+A \autoref{qd:correlatos} reúne as funcionalidades e boas práticas extraídas dos trabalhos correlatos descritos na Seção~2.7.
+
+\begin{table}[H]
+	\centering
+	\caption{Funcionalidades e boas práticas dos trabalhos correlatos}
+	\label{qd:correlatos}
+	\small
+	\begin{tabular}{p{3.3cm}p{6.4cm}p{4.5cm}}
+		\hline
+		\textbf{Trabalho} & \textbf{Funcionalidades e características} & \textbf{Boa prática aproveitada} \\
+		\hline
+		\textcite{ribeiro2025napne} & Sistema de gestão do NAPNE; centraliza fluxos e demandas; controle de acesso por perfis & Perfis de usuário; centralização de demandas \\
+		\textcite{pereira2021uniguia} & Aplicativo móvel; síntese de voz; leitura de \textit{QR Codes} para locomoção & Dispositivo móvel como canal de autonomia; recursos de voz \\
+		\textcite{nascimento2021acessibilidade} & Cartilha em Libras para o ambiente virtual de aprendizagem & Orientações acessíveis e comunicação adaptada \\
+		\textcite{rocha2024pcdes} & Plataforma digital multimídia de comunicação e informação acessível & Centralização de informações e divulgação de ações na área pública \\
+		\textcite{portella2025inclusao} & Auditoria de acessibilidade com validadores e avaliação humana & Combinar verificação automática e avaliação humana \\
+		\hline
+	\end{tabular}
+	\begin{flushleft}
+		\small Fonte: Autoria própria (2026), com base nos trabalhos citados.
+	\end{flushleft}
+\end{table}
+
+
+\section{Análise do questionário}
+\label{sec:questionario}
+
+O questionário (Apêndice~\ref{ap:questionario}) foi respondido por quatro membros do NAPNE, atuantes em diferentes frentes de atendimento e docência, cujos cargos específicos não foram detalhados a fim de preservar o anonimato dos participantes diante do porte reduzido da equipe. Por serem poucas respostas, elas são tratadas como dado complementar às fontes, sem pretensão de representar todo o núcleo, e são apresentadas em contagens, sem percentuais. A \autoref{qd:questionario} resume as respostas às questões fechadas.
+
+\begin{table}[H]
+	\centering
+	\caption{Respostas às questões fechadas do questionário (n = 4)}
+	\label{qd:questionario}
+	\small
+	\begin{tabular}{p{6.2cm}p{8cm}}
+		\hline
+		\textbf{Questão} & \textbf{Respostas (número de respondentes)} \\
+		\hline
+		Como as demandas chegam ao NAPNE (múltipla escolha) & Encaminhamento de professores ou coordenação: 4; e-mail institucional: 4; comparecimento presencial: 3; mensagens de WhatsApp: 0 \\
+		\hline
+		Maiores dificuldades (até 3) & Desconhecimento do núcleo por alunos elegíveis: 4; barreiras físicas ou geográficas: 1; ruídos na comunicação inicial: 1; dificuldade de centralizar o histórico: 1; sobrecarga de processos manuais: 0 \\
+		\hline
+		Área pública do aplicativo (escolha única) & Guia ``O que é o NAPNE'' e quem tem direito ao suporte: 3; outra (acessibilidade, texto simples, áudio e legendas): 1; apresentação da equipe, mural e cartilhas: 0 \\
+		\hline
+		Formato do formulário do estudante (escolha única) & Modelo misto (pedido online e plano pedagógico presencial): 2; apenas agendamento presencial pelo aplicativo: 1; campos objetivos e anexo de laudos: 1 \\
+		\hline
+		Quem acessa histórico e laudos (escolha única) & Equipe do NAPNE e coordenação do curso: 2; apenas a equipe técnica do NAPNE: 2; toda a comunidade acadêmica: 0 \\
+		\hline
+	\end{tabular}
+	\begin{flushleft}
+		\small Fonte: Autoria própria (2026).
+	\end{flushleft}
+\end{table}
+
+Os quatro respondentes assinalaram o desconhecimento do núcleo por estudantes elegíveis entre as principais dificuldades, o que converge com o problema delineado a partir da literatura. Em contrapartida, as barreiras físicas ou geográficas foram assinaladas por uma pessoa e a sobrecarga de processos manuais por nenhuma, o que oferece pouco apoio às premissas sobre locomoção e fluxos manuais apresentadas nas Tabelas 1 e 2.
+
+Quanto à chegada das demandas, o encaminhamento de professores ou coordenação e o e-mail institucional foram assinalados por todos, e o comparecimento presencial por três. Como a questão não mede a frequência de cada via, as respostas não permitem afirmar que o atendimento é predominantemente presencial. Elas indicam, porém, que docentes e coordenações participam da entrada das demandas.
+
+Na questão aberta sobre o acompanhamento histórico dos estudantes, três pessoas responderam e uma deixou em branco. As respostas descrevem o uso de fichas e pastas físicas, com risco de perda de documentos e de dependência de vários colaboradores, e a transição para o sistema acadêmico Cajuí, que já conta com um espaço de Atendimento Educacional Especializado para registro de atendimentos, intervenções e encaminhamentos. Uma resposta observa que um sistema centralizado poderia facilitar o acesso autorizado ao histórico e reduzir o risco de perda de informações.
+
+Para a área pública do aplicativo, três respondentes escolheram um guia sobre o que é o NAPNE e quem tem direito ao suporte, e um destacou a importância de texto simples, áudio e legendas. Como a escolha era única, a ausência de marcações na apresentação da equipe, no mural e nas cartilhas não significa rejeição dessas opções. As respostas divergiram quanto ao formato do formulário do estudante, com maior número de indicações para o modelo misto, e quanto a quem deve acessar o histórico e os laudos, com empate entre a equipe técnica apenas e a equipe com a coordenação do curso. Nenhum respondente indicou toda a comunidade acadêmica. As sugestões de frases de acolhimento recebidas (três, com uma resposta em branco) destacaram os temas de não percorrer o caminho sozinho, pertencimento e direito de aprender e caminhada inclusiva.
+
+\section{Requisitos}
+\label{sec:requisitos}
+
+Os requisitos foram derivados das fontes e confrontados com as respostas, conforme a Seção~\ref{sec:questionario}. Os quadros a seguir apresentam os requisitos funcionais e não funcionais, com a origem de cada um e a relação com as respostas do questionário. Itens marcados como proposta dos autores não vieram das respostas.
+
+\begin{longtable}{p{1.3cm}p{6.8cm}p{3cm}p{3.1cm}}
+	\caption{Requisitos funcionais}
+	\label{qd:rf} \\
+	\hline
+	\textbf{Cód.} & \textbf{Descrição} & \textbf{Origem} & \textbf{Respostas} \\
+	\hline
+	\endfirsthead
+	\hline
+	\textbf{Cód.} & \textbf{Descrição} & \textbf{Origem} & \textbf{Respostas} \\
+	\hline
+	\endhead
+	RF01 & Guia ``O que é o NAPNE'' e quem tem direito ao suporte, na tela pré-login & Tabela 1; Resultados esperados do projeto & Sim (3 de 4) \\
+	RF02 & Apresentação da equipe, mural de ações e cartilhas na área pública (prioridade baixa) & Tabela 1; Seção 2.7 & Não escolhidos (escolha única) \\
+	RF03 & Cadastro e login do estudante e da equipe; avaliar credenciais já usadas no Cajuí (proposta dos autores) & Introdução & Não perguntado \\
+	RF04 & Pedido digital de apoio pelo estudante, no modelo misto: abertura online e plano pedagógico presencial & Introdução; Tabela 1 & Sim, com divergência (modelo misto: 2) \\
+	RF05 & Solicitação de agendamento do atendimento presencial inicial & Seção 2.4 & Sim (1 escolheu apenas isso; também faz parte do modelo misto) \\
+	RF06 & Acompanhamento, pelo estudante, do status da demanda & Tabela 2 & Não perguntado \\
+	RF07 & Painel da equipe para receber e triar demandas & Resultados esperados do projeto; Tabela 2 & Indireto (vias de entrada) \\
+	RF08 & Registro de encaminhamento feito por docente ou coordenação & Nova & Sim (encaminhamento: 4 de 4) \\
+	RF09 & Registro histórico dos atendimentos voltado ao acompanhamento do estudante, atuando de forma complementar ao sistema Cajuí & Seção 1.4 & Sim (menção ao Cajuí) \\
+	RF10 & Mensagens entre estudante e núcleo dentro da demanda & Introdução & Não perguntado \\
+	RF11 & Notificações de mudança de status (proposta dos autores) & Seção 2.4 & Não perguntado \\
+	RF12 & Indicadores agregados e anonimizados & Tabela 2; Seção 2.4 & Não perguntado \\
+	RF13 & Perfis de acesso: estudante, equipe do NAPNE, coordenação de curso (visão limitada, a definir) e visitante & Plano de trabalho; \textcite{ribeiro2025napne} & Sim, com divergência \\
+	\hline
+\end{longtable}
+
+\begin{longtable}{p{1.5cm}p{6.8cm}p{2.9cm}p{3cm}}
+	\caption{Requisitos não funcionais}
+	\label{qd:rnf} \\
+	\hline
+	\textbf{Cód.} & \textbf{Descrição} & \textbf{Origem} & \textbf{Respostas} \\
+	\hline
+	\endfirsthead
+	\hline
+	\textbf{Cód.} & \textbf{Descrição} & \textbf{Origem} & \textbf{Respostas} \\
+	\hline
+	\endhead
+	RNF01 & Consentimento explícito para o tratamento de dados & LGPD; Seção 2.4 & Tema do sigilo \\
+	RNF02 & \textit{Privacy by Design}: proteção de dados desde a concepção & LGPD; Seção 2.4 & Não perguntado \\
+	RNF03 & Acesso a histórico e laudos restrito por perfil. Decisão pendente: apenas equipe técnica, ou equipe e coordenação. Sugestão dos autores: partir do mais restrito e dar à coordenação apenas o mínimo necessário & LGPD & Sim, empate 2 a 2 \\
+	RNF04 & Anonimização nos indicadores & Seção 2.4 & Não perguntado \\
+	RNF05 & Conformidade com a WCAG 2.1, nível AA & Seção 2.6 & Indireto \\
+	RNF06 & Conformidade com o eMAG & Seção 2.6 & Não perguntado \\
+	RNF07 & Plataforma Android, seguindo o Material Design & Seção 3.4.2 & Não perguntado \\
+	RNF08 & Compatibilidade com leitores de tela & WCAG (princípio robusto) & Indireto \\
+	RNF09 & Texto simples, conteúdo em áudio e legendas & WCAG; respostas & Sim (1 resposta) \\
+	RNF10 & Usabilidade conforme as heurísticas de Nielsen & \textcite{nielsen1994enhancing} & Não perguntado \\
+	RNF11 & Linguagem acolhedora e frases encorajadoras & Tabela 1 & Sim (3 sugestões) \\
+	RNF12 & Tratamento cuidadoso de laudos e dados de saúde, com anexos protegidos & LGPD & Sim (laudos citados) \\
+	\hline
+\end{longtable}
+
+\subsection{Matriz de escopo}
+
+A \autoref{qd:escopo} apresenta a matriz de escopo proposta para orientar a priorização das funcionalidades do sistema. Ressalta-se que essa delimitação não foi submetida à validação formal da equipe do NAPNE, devendo ser compreendida como uma proposta conceitual inicial sujeita a ajustes conforme as demandas institucionais.
+
+\begin{table}[H]
+	\centering
+	\caption{Matriz de escopo proposta}
+	\label{qd:escopo}
+	\small
+	\begin{tabular}{p{7cm}p{7cm}}
+		\hline
+		\textbf{O aplicativo faria} & \textbf{O aplicativo não faria} \\
+		\hline
+		Registro e acompanhamento de demandas & Substituir o atendimento pedagógico e humano presencial \\
+		Área pública informativa sobre o NAPNE & Diagnosticar ou avaliar clinicamente o estudante \\
+		Comunicação entre estudante e núcleo dentro da demanda & Substituir o sistema acadêmico Cajuí \\
+		Indicadores agregados e anonimizados & Ser implementado ou colocado em produção neste trabalho \\
+		\hline
+	\end{tabular}
+	\begin{flushleft}
+		\small Fonte: Autoria própria (2026).
+	\end{flushleft}
+\end{table}
+
+\section{Modelagem conceitual}
+
+A modelagem utiliza dois diagramas UML. Os atores do diagrama de casos de uso são o estudante, a equipe do NAPNE, o visitante da área pública e, a depender da decisão sobre o acesso a dados (RNF03 e RF13), a coordenação de curso e o docente que encaminha demandas. Os casos de uso do visitante são consultar as informações do NAPNE, as orientações e o mural. Os do estudante são cadastrar-se, entrar, registrar demanda, acompanhar demanda, enviar mensagem e solicitar agendamento. Os da equipe são entrar, triar demanda, atualizar status, responder mensagem, consultar histórico e gerar indicadores. O acesso a dados sensíveis é restrito à equipe autorizada.
+
+No diagrama de classes, as classes principais são Usuário (com as especializações Estudante e Membro do NAPNE), Demanda, Mensagem, Agendamento e Conteúdo Público. Um estudante abre várias demandas, um membro da equipe gerencia várias demandas, cada demanda possui várias mensagens e pode gerar um agendamento, e a equipe publica o conteúdo público. Na classe Demanda, as solicitações são classificadas por categorias alinhadas às frentes de atuação do núcleo — tais como acolhimento inicial, adaptação de material didático, solicitação de tecnologia assistiva, apoio de intérprete de Libras e orientações gerais —, permitindo a triagem organizada pela equipe sem exigir preenchimento complexo por parte do estudante.
+
+A \autoref{fig:uml_uc} apresenta o diagrama de casos de uso e a \autoref{fig:uml_cls} o diagrama de classes. O ator Docente/Coordenação aparece apenas com o caso de uso de registrar encaminhamento, por ter sido a via de entrada assinalada por todos os respondentes; a extensão de seu acesso a dados depende da decisão sobre o RNF03.
+
+\begin{figure}[H]
+	\centering
+	\caption{Diagrama de casos de uso da proposta.}
+	\label{fig:uml_uc}
+	\includegraphics[height=11cm]{figuras/diagrama-casos-de-uso.png}
+	\begin{flushleft}
+		\small Fonte: Autoria própria (2026).
+	\end{flushleft}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Diagrama de classes da proposta.}
+	\label{fig:uml_cls}
+	\includegraphics[width=0.75\textwidth]{figuras/diagrama-de-classes.png}
+	\begin{flushleft}
+		\small Fonte: Autoria própria (2026).
+	\end{flushleft}
+\end{figure}
+
+\section{Visão geral do sistema}
+
+O sistema proposto é um aplicativo móvel para Android, em nível conceitual, com duas vertentes. A vertente pública é aberta antes do \textit{login} e tem caráter de acolhimento e informação: apresenta o NAPNE, quem tem direito ao suporte, orientações pedagógicas e conteúdos acessíveis, para aproximar estudantes que ainda desconhecem o núcleo. A vertente transacional privada exige autenticação e se destina ao registro, à triagem e ao acompanhamento das demandas, com troca de mensagens e solicitação de agendamento, preservando o atendimento pedagógico presencial. A equipe conta com painel de gestão e indicadores agregados e anonimizados. O desenho segue o Material Design, a WCAG 2.1 (nível AA) e o eMAG, com linguagem acolhedora, e o tratamento de dados segue a LGPD e os princípios de \textit{Privacy by Design}.
+
+\section{Protótipo de interface}
+\label{sec:prototipo}
+
+O protótipo navegável de média fidelidade foi desenvolvido utilizando HTML, CSS e JavaScript (com \textit{layout} responsivo projetado para dispositivos móveis em largura de 390~px) e contempla 15 telas e estados de interação que cobrem os fluxos completos dos perfis previstos:
+\begin{itemize}
+	\item \textbf{Início público (Tela 1):} apresenta recursos de acessibilidade, leitura em áudio da página, mensagem de acolhimento, guia explicativo sobre o NAPNE, público-alvo atendido e acesso à tela de entrada;
+	\item \textbf{Autenticação (Telas 2 e 3):} tela de \textit{login} com validação de campos obrigatórios e mensagens de erro, diferenciando automaticamente os perfis de estudante e de equipe conforme a credencial informada;
+	\item \textbf{Área do estudante (Telas 4, 9, 10 e 15):} exibe o painel ``Minhas solicitações'' com protocolos, datas, resumo e \textit{status} visual (\textit{Recebida}, \textit{Em análise} e \textit{Atendida}), além da tela dedicada de detalhes da solicitação e atualização dinâmica da situação após triagem da equipe;
+	\item \textbf{Abertura de nova solicitação (Telas 5 a 8):} formulário estruturado com seleção do tipo de apoio (acolhimento inicial, adaptação de material didático, tecnologia assistiva, intérprete de Libras ou orientações gerais), descrição com contador de caracteres, opção de agendamento presencial (data e horário), anexo opcional de documento ou laudo, aceite de consentimento conforme a LGPD, validação de erros e tela de confirmação com geração de protocolo;
+	\item \textbf{Painel da equipe do NAPNE (Telas 11 a 14):} ambiente restrito com contadores gerais, busca por número de protocolo, filtros por situação e tipo de apoio, visualização de detalhes, fluxo de atualização de \textit{status} em dois passos com confirmação e painel de indicadores agregados e anonimizados (tempo médio de primeiro atendimento e distribuição por categoria).
+\end{itemize}
+
+As Figuras~\ref{fig:telas1} e~\ref{fig:telas2} ilustram as telas principais do protótipo navegável. No fluxo de navegação, o visitante parte do início público e segue para a autenticação; o estudante, após entrar, consulta suas solicitações, visualiza detalhes ou registra um novo pedido; a equipe acessa o painel restrito, filtra demandas, atualiza situações e acompanha os indicadores; e, em todos os perfis, é possível sair e retornar à tela inicial pública. Ressalta-se que a interface específica de encaminhamento docente permanece prevista para etapas futuras de implementação, e que o protótipo possui caráter demonstrativo, simulando as interações no navegador sem realizar autenticação, envio ou armazenamento real de dados.
+
+\begin{figure}[H]
+	\centering
+	\caption{Telas principais do protótipo: início público, autenticação e lista de solicitações.}
+	\label{fig:telas1}
+	\begin{minipage}[b]{0.31\textwidth}
+		\centering
+		\includegraphics[height=8.5cm,keepaspectratio]{figuras/01-pagina-inicial.png}
+		\par\vspace{3pt}\footnotesize (a) Início público (Tela 1)
+	\end{minipage}
+	\hfill
+	\begin{minipage}[b]{0.31\textwidth}
+		\centering
+		\includegraphics[height=8.5cm,keepaspectratio]{figuras/02-login.png}
+		\par\vspace{3pt}\footnotesize (b) Entrada (Tela 2)
+	\end{minipage}
+	\hfill
+	\begin{minipage}[b]{0.31\textwidth}
+		\centering
+		\includegraphics[height=8.5cm,keepaspectratio]{figuras/04-minhas-solicitacoes.png}
+		\par\vspace{3pt}\footnotesize (c) Minhas solicitações (Tela 4)
+	\end{minipage}
+	\begin{flushleft}
+		\small Fonte: Autoria própria (2026).
+	\end{flushleft}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Telas principais do protótipo: nova solicitação, confirmação e painel da equipe.}
+	\label{fig:telas2}
+	\begin{minipage}[b]{0.31\textwidth}
+		\centering
+		\includegraphics[height=8.5cm,keepaspectratio]{figuras/05-nova-solicitacao.png}
+		\par\vspace{3pt}\footnotesize (d) Nova solicitação (Tela 5)
+	\end{minipage}
+	\hfill
+	\begin{minipage}[b]{0.31\textwidth}
+		\centering
+		\includegraphics[height=8.5cm,keepaspectratio]{figuras/08-solicitacao-enviada-sucesso.png}
+		\par\vspace{3pt}\footnotesize (e) Confirmação de envio (Tela 8)
+	\end{minipage}
+	\hfill
+	\begin{minipage}[b]{0.31\textwidth}
+		\centering
+		\includegraphics[height=8.5cm,keepaspectratio]{figuras/11-painel-equipe.png}
+		\par\vspace{3pt}\footnotesize (f) Painel da equipe (Tela 11)
+	\end{minipage}
+	\begin{flushleft}
+		\small Fonte: Autoria própria (2026).
+	\end{flushleft}
+\end{figure}
+
+
+\section{Avaliação heurística}
+\label{sec:avaliacao-heuristica}
+
+A avaliação seguiu as dez heurísticas de \textcite{nielsen1994enhancing}: visibilidade do status do sistema; correspondência entre o sistema e o mundo real; controle e liberdade do usuário; consistência e padrões; prevenção de erros; reconhecimento em vez de memorização; flexibilidade e eficiência de uso; design estético e minimalista; ajuda ao usuário para reconhecer, diagnosticar e corrigir erros; e ajuda e documentação. A severidade de cada problema foi classificada de 0 a 4 (0, não é um problema; 1, cosmético; 2, problema pequeno; 3, problema grande; 4, catastrófico). Complementarmente, aplicou-se um \textit{checklist} baseado nos critérios da WCAG 2.1, nível AA \cite{w3c2018}, e do eMAG \cite{brasil2014} para interfaces móveis.
+
+\subsection{Procedimento}
+
+A avaliação foi realizada em novembro de 2026 sobre as 15 telas e estados de interação do protótipo navegável de média fidelidade (cujas interfaces principais são ilustradas nas Figuras~\ref{fig:telas1} e~\ref{fig:telas2}), planejado para a plataforma Android: página inicial; \textit{login} (com e sem mensagens de erro); acompanhamento das solicitações do estudante (quatro estados); criação de uma nova solicitação (formulário vazio, com erros, preenchido e confirmação de envio); e painel da equipe do NAPNE (lista, atualização de situação, confirmação e detalhes).
+
+A inspeção foi conduzida por um dos autores e revisada pelo segundo autor, contando com o apoio auxiliar de ferramenta de inteligência artificial na estruturação inicial do \textit{checklist}, cujos apontamentos foram integralmente verificados e validados manualmente no protótipo. Cada tela foi examinada à luz das dez heurísticas e dos critérios de acessibilidade, registrando-se a tela, a heurística ou critério violado, a severidade e a correção proposta. A severidade considerou a frequência com que o problema ocorre, seu impacto sobre a tarefa do usuário e sua persistência. Como o público do aplicativo inclui pessoas com deficiência, TDAH e dislexia, os problemas que dificultam o acesso ou a compreensão receberam peso maior.
+
+Cinco apontamentos dependiam de teste direto no protótipo navegável e foram verificados manualmente: contraste e tamanho dos textos, tamanho do botão ``Sair'', saída do formulário sem aviso e presença do botão de áudio no painel da equipe.
+
+\subsection{Pontos positivos}
+
+Antes dos problemas, a avaliação identificou acertos que devem ser preservados:
+
+\begin{itemize}
+	\item o recurso de áudio (``Ouvir tela'') está presente na maioria das telas, o que é coerente com o propósito de acessibilidade do aplicativo;
+	\item os erros e os \textit{status} não dependem apenas da cor, pois combinam texto, ícone e borda, em conformidade com o critério 1.4.1 da WCAG;
+	\item a visibilidade do \textit{status} é boa nos fluxos principais: os contadores se atualizam após o envio de uma solicitação (de três para quatro) e após a mudança de situação pela equipe, com consistência entre a área do estudante e a da equipe;
+	\item a tela de confirmação do envio apresenta protocolo e resumo do pedido de forma clara;
+	\item a atualização de situação pela equipe ocorre em dois passos, com opções de confirmar e cancelar;
+	\item o painel da equipe oferece busca por protocolo e filtros com quantidade, e protege a privacidade com identificadores neutros e indicadores agregados e anonimizados.
+\end{itemize}
+
+\subsection{Problemas encontrados}
+
+Foram registrados 45 possíveis problemas. Após a verificação no protótipo, três foram descartados (nota 0), restando 42 problemas confirmados, distribuídos conforme a Tabela~\ref{tab:resumo-severidade}. A lista completa, com tela, heurística, severidade e recomendação de cada um, encontra-se no Apêndice~\ref{ap:problemas}.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Distribuição dos problemas confirmados por severidade}
+	\label{tab:resumo-severidade}
+	\centering
+	\begin{tabular}{lc}
+		\toprule
+		\textbf{Severidade} & \textbf{Quantidade} \\
+		\midrule
+		4 -- Catastrófico & 1 \\
+		3 -- Problema grande & 16 \\
+		2 -- Problema pequeno & 18 \\
+		1 -- Cosmético & 7 \\
+		\midrule
+		\textbf{Total confirmado} & \textbf{42} \\
+		\bottomrule
+	\end{tabular}
+	\begin{flushleft}
+		\small Fonte: Autoria própria (2026).
+	\end{flushleft}
+\end{table}
+
+O único problema de severidade 4 é a ausência da função de mensagens (P41). A comunicação entre estudante e equipe é um dos objetivos declarados do aplicativo, mas nenhuma das telas avaliadas permite essa conversa. A ausência deixa o estudante sem como corrigir, complementar ou acompanhar seu pedido (P20) e a equipe sem canal seguro para combinar o atendimento (P40). As abas ``Perfil'', ``Indicadores'', ``Triagem'' e ``Configurações'' do painel também não possuem tela no protótipo.
+
+Os 16 problemas de severidade 3 concentram-se em quatro temas:
+
+\begin{enumerate}
+	\item \textbf{Informação insuficiente para o estudante:} o aplicativo remete a ``canais institucionais'' sem dizer quais são (P18), não informa contato a quem não consegue entrar (P07), e os \textit{status} não explicam o próximo passo, o prazo nem como o estudante será avisado (P16 e P17);
+	\item \textbf{Linguagem técnica:} termos como ``triagem inicial'', ``documentação inicial sob conferência'' e ``plano pedagógico individualizado'' podem não ser compreendidos, sobretudo por estudantes com dislexia ou TDAH (P15), e há nomes de situação inconsistentes no painel (P35);
+	\item \textbf{Prevenção de erros no formulário:} o campo de data aceitou um domingo sem aviso e sem informar o horário de funcionamento do NAPNE (P25), a saída do formulário apaga o texto digitado sem confirmação (P28) e o termo de consentimento não detalha quem acessa os dados nem por quanto tempo, embora laudos contenham dados de saúde (P30);
+	\item \textbf{Painel da equipe:} botões repetidos sem identificar o pedido, o que prejudica o uso com leitor de tela (P37), falta de ordenação e de alerta para pedidos parados (P39), situações de atendimento limitadas (P42) e tela de detalhes sem ações da equipe (P44).
+\end{enumerate}
+
+Outro padrão recorrente é a variação de elementos entre telas: o botão de áudio aparece com texto em umas telas, apenas como ícone em outras (P12) e está ausente na confirmação de envio (P32) e no painel da equipe (P45); datas e horários aparecem em formatos diferentes, como 11/29/2026 e 29/11/2026 (P24). Esses casos indicam a necessidade de um guia de padronização dos componentes.
+
+\subsection{Itens verificados e descartados}
+
+Três apontamentos iniciais não foram confirmados no teste do protótipo e receberam nota 0: contraste insuficiente dos textos pequenos (P06), textos muito pequenos (P22) e botão ``Sair'' pequeno (P14). Eles não entram na contagem de problemas e indicam que o protótipo atende a esses critérios.
+
+\subsection{Correções recomendadas}
+
+As correções foram propostas como recomendações técnicas para a etapa futura de implementação, organizadas na seguinte ordem de prioridade:
+
+\begin{enumerate}
+	\item criar a função de mensagens entre estudante e equipe (P41), o que também resolve os problemas P20 e P40;
+	\item informar contatos e canais reais, prazos e próximos passos de cada situação (P07, P16, P17 e P18);
+	\item reescrever os textos em linguagem simples e unificar os nomes das situações (P15 e P35);
+	\item padronizar o botão de áudio, com o texto ``Ouvir tela'' em todas as telas e na mesma posição (P12, P32 e P45);
+	\item prevenir erros no formulário: bloquear fins de semana, feriados e datas passadas, padronizar o formato dd/mm/aaaa e confirmar a saída com texto preenchido (P24, P25 e P28);
+	\item detalhar o consentimento de uso dos dados e incluir link para a política de privacidade (P30);
+	\item ampliar as ações do painel da equipe: nomes acessíveis nos botões, ordenação, alerta de pedidos parados, novas situações de atendimento e ações na tela de detalhes (P37, P39, P42 e P44);
+	\item por fim, corrigir os problemas de severidade 1 e 2, relacionados à padronização visual, ao excesso de elementos repetidos e às mensagens de erro.
+\end{enumerate}
+
+Ressalta-se que, em conformidade com o escopo conceitual deste estudo, todas as correções listadas permanecem registradas como recomendações de refinamento para a fase subsequente de desenvolvimento, não tendo sido aplicadas ao código do protótipo nesta etapa.
+
+
+\section{Discussão}
+\label{sec:discussao}
+
+Os resultados convergem com a literatura quanto à importância de canais de comunicação que aproximem o núcleo dos estudantes \cite{dore2011permanencia}, uma vez que o desconhecimento do NAPNE foi apontado pelos quatro respondentes. As respostas acrescentam elementos que não constavam das fontes: a entrada das demandas por docentes e coordenações, a preocupação com texto simples, áudio e legendas, e a divergência sobre quem deve acessar os laudos, que reforça a necessidade de controle de acesso por perfil (RNF03).
+
+Um ponto relevante identificado na análise diz respeito à delimitação institucional da proposta. Duas respostas do questionário indicam que o registro interno dos atendimentos do núcleo encontra-se em processo de transição para o sistema institucional Cajuí, o qual já dispõe de um módulo voltado ao Atendimento Educacional Especializado. Diante desse cenário, e em consonância com a diretriz de interoperabilidade prevista na modelagem (RNF09), a contribuição do aplicativo proposto é delimitada como uma interface móvel especializada no acolhimento, na comunicação acessível e na aproximação inicial do estudante com o NAPNE — atuando de forma complementar ao Cajuí, e não como seu substituto.
+
+Quanto à hipótese de que uma proposta conceitual de sistema digital contribui para a organização e a agilidade do acompanhamento das demandas, ela só pode ser discutida em nível conceitual. Não houve implementação nem validação empírica com usuários finais, de modo que os resultados indicam coerência entre as necessidades identificadas e a solução modelada, sem medir seu efeito em uso real. Ainda assim, a avaliação heurística conduzida sobre o protótipo — fundamentada nas heurísticas de Nielsen, na WCAG 2.1 (nível AA) e no eMAG — permitiu inspecionar tecnicamente os fluxos propostos, identificar barreiras potenciais de navegação e acessibilidade e gerar recomendações práticas de melhoria na interface, conferindo maior maturidade ao modelo conceitual para futuras etapas de desenvolvimento e testes com discentes e servidores.
+
+\section{Limitações}
+\label{sec:limitacoes}
+
+Este estudo apresenta limitações. Primeiro, o questionário teve apenas quatro respostas, que não representam todo o núcleo e foram usadas como dado complementar. Segundo, os respondentes não cobrem todas as funções do núcleo, e duas questões abertas ficaram com uma resposta em branco. Terceiro, não houve coleta com estudantes nem validação da proposta com usuários reais. Quarto, a proposta é conceitual: não foi implementada nem testada em uso. Quinto, a avaliação heurística foi conduzida por apenas dois avaliadores, o que limita a abrangência na detecção de problemas de usabilidade e acessibilidade. Como trabalhos futuros, propõe-se ampliar a coleta com o NAPNE, validar a matriz de escopo com a equipe, aplicar a escala SUS \cite{brooke1996} com a equipe e com estudantes, e implementar e testar a solução.
